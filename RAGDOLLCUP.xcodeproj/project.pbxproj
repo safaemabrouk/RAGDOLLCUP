@@ -1,0 +1,287 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		4A15C4062BE5C2A5ED253222 /* AppMain.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4DF39ACE537246DD4E9CADAF /* AppMain.swift */; };
+		AEB2FB6978354DCB93209DD7 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 73A4174EC790E02627149BC1 /* Assets.xcassets */; };
+		FB816EF3BB906EA9FE7542F0 /* www in Resources */ = {isa = PBXBuildFile; fileRef = 172EFF8B0FE8CF45996E3BA3 /* www */; };
+		DFE055553B491C94FEA7D732 /* GoogleMobileAds in Frameworks */ = {isa = PBXBuildFile; productRef = DD7A3216D7E9B72A469319D4 /* GoogleMobileAds */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A86B876AB2D926FB39BC5545 /* RAGDOLLCUP.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "RAGDOLLCUP.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		4DF39ACE537246DD4E9CADAF /* AppMain.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppMain.swift; sourceTree = "<group>"; };
+		73A4174EC790E02627149BC1 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		8725B23FF2221437BBF92309 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		172EFF8B0FE8CF45996E3BA3 /* www */ = {isa = PBXFileReference; lastKnownFileType = folder; path = www; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		557F2A071AE2AE424942AFED /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DFE055553B491C94FEA7D732 /* GoogleMobileAds in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		CB850EFA61A9FFF3A030C34C = {
+			isa = PBXGroup;
+			children = (
+				8E5EC117B12292D38BBEC437 /* RAGDOLLCUP */,
+				F82A05154753459E208BC300 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		8E5EC117B12292D38BBEC437 /* RAGDOLLCUP */ = {
+			isa = PBXGroup;
+			children = (
+				4DF39ACE537246DD4E9CADAF /* AppMain.swift */,
+				73A4174EC790E02627149BC1 /* Assets.xcassets */,
+				172EFF8B0FE8CF45996E3BA3 /* www */,
+				8725B23FF2221437BBF92309 /* Info.plist */,
+			);
+			path = "RAGDOLLCUP";
+			sourceTree = "<group>";
+		};
+		F82A05154753459E208BC300 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A86B876AB2D926FB39BC5545 /* RAGDOLLCUP.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		6CA42AA97C475E92450D9244 /* RAGDOLLCUP */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 487F726AFBD33DC4F5F74A84 /* Build configuration list for PBXNativeTarget "RAGDOLLCUP" */;
+			buildPhases = (
+				8F08A9CCF929B082C48190BC /* Sources */,
+				557F2A071AE2AE424942AFED /* Frameworks */,
+				AE81D0DD6CA4CCCFA1F568CB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "RAGDOLLCUP";
+			packageProductDependencies = (
+				DD7A3216D7E9B72A469319D4 /* GoogleMobileAds */,
+			);
+			productName = "RAGDOLLCUP";
+			productReference = A86B876AB2D926FB39BC5545 /* RAGDOLLCUP.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		23A657225BC94FA75D07087A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					6CA42AA97C475E92450D9244 = {
+						CreatedOnToolsVersion = 26.0;
+					};
+				};
+			};
+			buildConfigurationList = 63F9FAB126D00126FFEA2B22 /* Build configuration list for PBXProject "RAGDOLLCUP" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = CB850EFA61A9FFF3A030C34C;
+			packageReferences = (
+				4EBCAE8E0E3B786148009171 /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */,
+			);
+			productRefGroup = F82A05154753459E208BC300 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				6CA42AA97C475E92450D9244 /* RAGDOLLCUP */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AE81D0DD6CA4CCCFA1F568CB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FB816EF3BB906EA9FE7542F0 /* www in Resources */,
+				AEB2FB6978354DCB93209DD7 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		8F08A9CCF929B082C48190BC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4A15C4062BE5C2A5ED253222 /* AppMain.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		CC75DB1B36643E45ACB6239B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		D15F35D71AEE15F07889096F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		0CE1AAD7150B2977DCFD64A3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "RAGDOLLCUP/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.ragdollmundialito.new";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1";
+			};
+			name = Debug;
+		};
+		D49FF1E6EB140075FD4D198D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "RAGDOLLCUP/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.ragdollmundialito.new";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		63F9FAB126D00126FFEA2B22 /* Build configuration list for PBXProject "RAGDOLLCUP" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CC75DB1B36643E45ACB6239B /* Debug */,
+				D15F35D71AEE15F07889096F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		487F726AFBD33DC4F5F74A84 /* Build configuration list for PBXNativeTarget "RAGDOLLCUP" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0CE1AAD7150B2977DCFD64A3 /* Debug */,
+				D49FF1E6EB140075FD4D198D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		4EBCAE8E0E3B786148009171 /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/googleads/swift-package-manager-google-mobile-ads.git";
+			requirement = {
+				kind = versionRange;
+				minimumVersion = 12.0.0;
+				maximumVersion = 99.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		DD7A3216D7E9B72A469319D4 /* GoogleMobileAds */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 4EBCAE8E0E3B786148009171 /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */;
+			productName = GoogleMobileAds;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 23A657225BC94FA75D07087A /* Project object */;
+}
