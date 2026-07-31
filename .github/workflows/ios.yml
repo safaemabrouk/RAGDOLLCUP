@@ -62,8 +62,12 @@ jobs:
             echo "::error::el secreto IOS_DIST_P12_BASE64 tenga el texto entero."
             exit 1
           fi
+          # se prueba con y sin -legacy: el formato que acepta Apple es el
+          # antiguo, y algunas versiones de OpenSSL lo piden explícitamente
           if ! openssl pkcs12 -in "$RUNNER_TEMP/cert.p12" -passin pass:"$P12_PASSWORD" \
-               -nokeys -noout >/dev/null 2>&1; then
+                 -nokeys -noout >/dev/null 2>&1 \
+             && ! openssl pkcs12 -legacy -in "$RUNNER_TEMP/cert.p12" \
+                 -passin pass:"$P12_PASSWORD" -nokeys -noout >/dev/null 2>&1; then
             echo "::error::El certificado no se abre con esa contraseña."
             echo "::error::Comprobá el secreto IOS_DIST_P12_PASSWORD: tiene que ser"
             echo "::error::exactamente la palabra que muestra certificado.py, sin espacios."
