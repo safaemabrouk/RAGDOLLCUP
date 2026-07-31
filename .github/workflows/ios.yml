@@ -54,7 +54,7 @@ jobs:
           /usr/libexec/PlistBuddy -c "Set :CFBundleVersion $BUILD" "RAGDOLLCUP/Info.plist"
           echo "BUILD_NUMBER=$BUILD" >> $GITHUB_ENV
 
-     - name: Archivar
+      - name: Archivar
         env:
           TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
         run: |
