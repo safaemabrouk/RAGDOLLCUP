@@ -1,6 +1,5 @@
 name: Compilar y subir a App Store Connect
 
-# Se lanza a mano desde la pestaña Actions, o al publicar una etiqueta v1.0, v1.1...
 on:
   workflow_dispatch:
     inputs:
@@ -13,17 +12,16 @@ on:
 
 jobs:
   build:
-    runs-on: macos-26          # imagen con Xcode 26, obligatorio desde abril de 2026
+    runs-on: macos-26
     timeout-minutes: 45
 
     env:
       PROYECTO: "RAGDOLLCUP.xcodeproj"
       ESQUEMA: "RAGDOLLCUP"
-      BUNDLE_ID: "com.ragdollmundialito.new"
 
     steps:
       - name: Descargar el repositorio
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Comprobar la versión de Xcode
         run: |
@@ -51,7 +49,6 @@ jobs:
 
       - name: Numerar la compilación
         run: |
-          # Cada ejecución sube el número de build; App Store Connect no acepta repetidos.
           BUILD=$(( ${{ github.run_number }} + 1 ))
           echo "Número de compilación: $BUILD"
           /usr/libexec/PlistBuddy -c "Set :CFBundleVersion $BUILD" "RAGDOLLCUP/Info.plist"
@@ -63,8 +60,6 @@ jobs:
           ISSUER_ID: ${{ secrets.APPSTORE_ISSUER_ID }}
           TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
         run: |
-          # pipefail es imprescindible: sin él, un fallo de xcodebuild quedaría
-          # tapado por el código de salida de xcbeautify y el flujo daría verde.
           set -o pipefail
           bonito() {
             if command -v xcbeautify >/dev/null 2>&1; then
@@ -84,7 +79,8 @@ jobs:
             -authenticationKeyID "$KEY_ID" \
             -authenticationKeyIssuerID "$ISSUER_ID" \
             DEVELOPMENT_TEAM="$TEAM_ID" \
-            CODE_SIGN_STYLE=Automatic
+            CODE_SIGN_STYLE=Automatic \
+            CODE_SIGN_IDENTITY="Apple Distribution"
 
       - name: Exportar el .ipa
         env:
@@ -129,7 +125,7 @@ jobs:
           IPA=$(ls "$RUNNER_TEMP"/ipa/*.ipa | head -1)
           xcrun altool --upload-app -f "$IPA" -t ios \
             --apiKey "$KEY_ID" --apiIssuer "$ISSUER_ID"
-          echo "Subida completada. La compilación tarda unos minutos en aparecer en TestFlight."
+          echo "Subida completada. Tarda unos minutos en aparecer en TestFlight."
 
       - name: Borrar la clave
         if: always()
