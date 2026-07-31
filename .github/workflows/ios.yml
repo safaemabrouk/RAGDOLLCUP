@@ -54,7 +54,7 @@ jobs:
           /usr/libexec/PlistBuddy -c "Set :CFBundleVersion $BUILD" "RAGDOLLCUP/Info.plist"
           echo "BUILD_NUMBER=$BUILD" >> $GITHUB_ENV
 
-    - name: Archivar
+      - name: Archivar
         env:
           KEY_ID: ${{ secrets.APPSTORE_KEY_ID }}
           ISSUER_ID: ${{ secrets.APPSTORE_ISSUER_ID }}
