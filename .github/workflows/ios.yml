@@ -53,7 +53,22 @@ jobs:
           security set-keychain-settings -lut 21600 "$KEYCHAIN"
           security unlock-keychain -p "$KEYCHAIN_PASS" "$KEYCHAIN"
 
-          echo "$P12_BASE64" | base64 --decode > "$RUNNER_TEMP/cert.p12"
+          # tr quita saltos y espacios sueltos que se cuelan al copiar y pegar
+          echo "$P12_BASE64" | tr -d '[:space:]' | base64 --decode > "$RUNNER_TEMP/cert.p12"
+          TAM=$(wc -c < "$RUNNER_TEMP/cert.p12" | tr -d ' ')
+          echo "Certificado decodificado: $TAM bytes"
+          if [ "$TAM" -lt 1000 ]; then
+            echo "::error::El certificado llegó incompleto ($TAM bytes). Revisá que"
+            echo "::error::el secreto IOS_DIST_P12_BASE64 tenga el texto entero."
+            exit 1
+          fi
+          if ! openssl pkcs12 -in "$RUNNER_TEMP/cert.p12" -passin pass:"$P12_PASSWORD" \
+               -nokeys -noout >/dev/null 2>&1; then
+            echo "::error::El certificado no se abre con esa contraseña."
+            echo "::error::Comprobá el secreto IOS_DIST_P12_PASSWORD: tiene que ser"
+            echo "::error::exactamente la palabra que muestra certificado.py, sin espacios."
+            exit 1
+          fi
           security import "$RUNNER_TEMP/cert.p12" -k "$KEYCHAIN" -P "$P12_PASSWORD" \
             -T /usr/bin/codesign -T /usr/bin/security
           security set-key-partition-list -S apple-tool:,apple:,codesign: \
@@ -65,7 +80,7 @@ jobs:
           security find-identity -v -p codesigning "$KEYCHAIN"
 
           # El perfil va a las dos rutas: Xcode 16 cambió de sitio
-          echo "$PROFILE_BASE64" | base64 --decode > "$RUNNER_TEMP/pp.mobileprovision"
+          echo "$PROFILE_BASE64" | tr -d '[:space:]' | base64 --decode > "$RUNNER_TEMP/pp.mobileprovision"
           UUID=$(security cms -D -i "$RUNNER_TEMP/pp.mobileprovision" | plutil -extract UUID raw -)
           NOMBRE=$(security cms -D -i "$RUNNER_TEMP/pp.mobileprovision" | plutil -extract Name raw -)
           echo "Perfil: $NOMBRE ($UUID)"
