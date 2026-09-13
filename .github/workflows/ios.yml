@@ -17,8 +17,8 @@ jobs:
     timeout-minutes: 45
 
     env:
-      PROYECTO: "RAGDOLLCUP.xcodeproj"
-      ESQUEMA: "RAGDOLLCUP"
+      PROYECTO: "RagdollClash.xcodeproj"
+      ESQUEMA: "RagdollClash"
       BUNDLE_ID: "com.ragdollmundialito.new"
 
     steps:
@@ -54,7 +54,7 @@ jobs:
           # Cada ejecución sube el número de build; App Store Connect no acepta repetidos.
           BUILD=$(( ${{ github.run_number }} + 1 ))
           echo "Número de compilación: $BUILD"
-          /usr/libexec/PlistBuddy -c "Set :CFBundleVersion $BUILD" "RAGDOLLCUP/Info.plist"
+          /usr/libexec/PlistBuddy -c "Set :CFBundleVersion $BUILD" "RagdollClash/Info.plist"
           echo "BUILD_NUMBER=$BUILD" >> $GITHUB_ENV
 
       - name: Archivar

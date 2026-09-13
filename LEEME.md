@@ -1,11 +1,11 @@
-# RAGDOLL CUP — proyecto iOS
+# Ragdoll Clash — proyecto iOS
 
 Generado con html2ios. Contiene una app nativa que muestra tu página web
 empaquetada dentro del binario, así que **funciona sin conexión**.
 
 | | |
 |---|---|
-| Nombre | RAGDOLL CUP |
+| Nombre | Ragdoll Clash |
 | Identificador | `com.ragdollmundialito.new` |
 | Versión | 1.0 (build 1) |
 | iOS mínimo | 15.0 |
@@ -31,7 +31,7 @@ No necesitás un Mac: todo lo demás se hace desde el navegador.
 3. **ID del paquete**: tiene que coincidir exactamente con `com.ragdollmundialito.new`.
    Si no aparece en la lista, crealo primero en
    <https://developer.apple.com/account/resources/identifiers/list>.
-4. SKU: cualquier código interno, por ejemplo `ragdollcup-001`.
+4. SKU: cualquier código interno, por ejemplo `ragdollclash-001`.
 
 ## Paso 2 · Crear la clave de API
 
@@ -49,7 +49,7 @@ por su cuenta los certificados y perfiles que hacen falta.
 ## Paso 3 · Subir el proyecto a GitHub
 
 ```bash
-cd "RAGDOLLCUP"          # la carpeta que generó html2ios
+cd "RagdollClash"          # la carpeta que generó html2ios
 git init
 git add .
 git commit -m "Primera versión"

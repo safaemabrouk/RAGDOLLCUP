@@ -17,7 +17,7 @@ enum Cfg {
     static let allowBounce   = false
     static let pullToRefresh = false
     static let externalMode  = "inapp"   // safari | inapp | same
-    static let bgColor       = UIColor(red: 0.953, green: 0.925, blue: 0.859, alpha: 1)
+    static let bgColor       = UIColor(red: 0.067, green: 0.067, blue: 0.067, alpha: 1)
     static let bannerUnitID  = "ca-app-pub-5906038972202011/6608620427"
     static let interstitialUnitID = "ca-app-pub-5906038972202011/5296106971"
     static let interstitialEvery  = 1

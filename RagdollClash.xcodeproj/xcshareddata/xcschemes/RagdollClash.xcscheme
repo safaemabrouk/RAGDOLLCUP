@@ -3,19 +3,19 @@
    <BuildAction parallelizeBuildables="YES" buildImplicitDependencies="YES">
       <BuildActionEntries>
          <BuildActionEntry buildForTesting="YES" buildForRunning="YES" buildForProfiling="YES" buildForArchiving="YES" buildForAnalyzing="YES">
-            <BuildableReference BuildableIdentifier="primary" BlueprintIdentifier="6CA42AA97C475E92450D9244" BuildableName="RAGDOLLCUP.app" BlueprintName="RAGDOLLCUP" ReferencedContainer="container:RAGDOLLCUP.xcodeproj"/>
+            <BuildableReference BuildableIdentifier="primary" BlueprintIdentifier="6CA42AA97C475E92450D9244" BuildableName="RagdollClash.app" BlueprintName="RagdollClash" ReferencedContainer="container:RagdollClash.xcodeproj"/>
          </BuildActionEntry>
       </BuildActionEntries>
    </BuildAction>
    <TestAction buildConfiguration="Debug" selectedDebuggerIdentifier="Xcode.DebuggerFoundation.Debugger.LLDB" selectedLauncherIdentifier="Xcode.DebuggerFoundation.Launcher.LLDB" shouldUseLaunchSchemeArgsEnv="YES"/>
    <LaunchAction buildConfiguration="Debug" selectedDebuggerIdentifier="Xcode.DebuggerFoundation.Debugger.LLDB" selectedLauncherIdentifier="Xcode.DebuggerFoundation.Launcher.LLDB" launchStyle="0" useCustomWorkingDirectory="NO" ignoresPersistentStateOnLaunch="NO" debugDocumentVersioning="YES" debugServiceExtension="internal" allowLocationSimulation="YES">
       <BuildableProductRunnable runnableDebuggingMode="0">
-         <BuildableReference BuildableIdentifier="primary" BlueprintIdentifier="6CA42AA97C475E92450D9244" BuildableName="RAGDOLLCUP.app" BlueprintName="RAGDOLLCUP" ReferencedContainer="container:RAGDOLLCUP.xcodeproj"/>
+         <BuildableReference BuildableIdentifier="primary" BlueprintIdentifier="6CA42AA97C475E92450D9244" BuildableName="RagdollClash.app" BlueprintName="RagdollClash" ReferencedContainer="container:RagdollClash.xcodeproj"/>
       </BuildableProductRunnable>
    </LaunchAction>
    <ProfileAction buildConfiguration="Release" shouldUseLaunchSchemeArgsEnv="YES" savedToolIdentifier="" useCustomWorkingDirectory="NO" debugDocumentVersioning="YES">
       <BuildableProductRunnable runnableDebuggingMode="0">
-         <BuildableReference BuildableIdentifier="primary" BlueprintIdentifier="6CA42AA97C475E92450D9244" BuildableName="RAGDOLLCUP.app" BlueprintName="RAGDOLLCUP" ReferencedContainer="container:RAGDOLLCUP.xcodeproj"/>
+         <BuildableReference BuildableIdentifier="primary" BlueprintIdentifier="6CA42AA97C475E92450D9244" BuildableName="RagdollClash.app" BlueprintName="RagdollClash" ReferencedContainer="container:RagdollClash.xcodeproj"/>
       </BuildableProductRunnable>
    </ProfileAction>
    <AnalyzeAction buildConfiguration="Debug"/>

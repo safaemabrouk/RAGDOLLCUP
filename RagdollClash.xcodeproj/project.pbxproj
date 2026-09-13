@@ -14,7 +14,7 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		A86B876AB2D926FB39BC5545 /* RAGDOLLCUP.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "RAGDOLLCUP.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		A86B876AB2D926FB39BC5545 /* RagdollClash.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "RagdollClash.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		4DF39ACE537246DD4E9CADAF /* AppMain.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppMain.swift; sourceTree = "<group>"; };
 		73A4174EC790E02627149BC1 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		8725B23FF2221437BBF92309 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
@@ -36,12 +36,12 @@
 		CB850EFA61A9FFF3A030C34C = {
 			isa = PBXGroup;
 			children = (
-				8E5EC117B12292D38BBEC437 /* RAGDOLLCUP */,
+				8E5EC117B12292D38BBEC437 /* RagdollClash */,
 				F82A05154753459E208BC300 /* Products */,
 			);
 			sourceTree = "<group>";
 		};
-		8E5EC117B12292D38BBEC437 /* RAGDOLLCUP */ = {
+		8E5EC117B12292D38BBEC437 /* RagdollClash */ = {
 			isa = PBXGroup;
 			children = (
 				4DF39ACE537246DD4E9CADAF /* AppMain.swift */,
@@ -49,13 +49,13 @@
 				172EFF8B0FE8CF45996E3BA3 /* www */,
 				8725B23FF2221437BBF92309 /* Info.plist */,
 			);
-			path = "RAGDOLLCUP";
+			path = "RagdollClash";
 			sourceTree = "<group>";
 		};
 		F82A05154753459E208BC300 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				A86B876AB2D926FB39BC5545 /* RAGDOLLCUP.app */,
+				A86B876AB2D926FB39BC5545 /* RagdollClash.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -63,9 +63,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		6CA42AA97C475E92450D9244 /* RAGDOLLCUP */ = {
+		6CA42AA97C475E92450D9244 /* RagdollClash */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 487F726AFBD33DC4F5F74A84 /* Build configuration list for PBXNativeTarget "RAGDOLLCUP" */;
+			buildConfigurationList = 487F726AFBD33DC4F5F74A84 /* Build configuration list for PBXNativeTarget "RagdollClash" */;
 			buildPhases = (
 				8F08A9CCF929B082C48190BC /* Sources */,
 				557F2A071AE2AE424942AFED /* Frameworks */,
@@ -75,12 +75,12 @@
 			);
 			dependencies = (
 			);
-			name = "RAGDOLLCUP";
+			name = "RagdollClash";
 			packageProductDependencies = (
 				DD7A3216D7E9B72A469319D4 /* GoogleMobileAds */,
 			);
-			productName = "RAGDOLLCUP";
-			productReference = A86B876AB2D926FB39BC5545 /* RAGDOLLCUP.app */;
+			productName = "RagdollClash";
+			productReference = A86B876AB2D926FB39BC5545 /* RagdollClash.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -98,7 +98,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 63F9FAB126D00126FFEA2B22 /* Build configuration list for PBXProject "RAGDOLLCUP" */;
+			buildConfigurationList = 63F9FAB126D00126FFEA2B22 /* Build configuration list for PBXProject "RagdollClash" */;
 			compatibilityVersion = "Xcode 14.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
@@ -114,7 +114,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				6CA42AA97C475E92450D9244 /* RAGDOLLCUP */,
+				6CA42AA97C475E92450D9244 /* RagdollClash */,
 			);
 		};
 /* End PBXProject section */
@@ -201,7 +201,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				GENERATE_INFOPLIST_FILE = NO;
-				INFOPLIST_FILE = "RAGDOLLCUP/Info.plist";
+				INFOPLIST_FILE = "RagdollClash/Info.plist";
 				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -225,7 +225,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				GENERATE_INFOPLIST_FILE = NO;
-				INFOPLIST_FILE = "RAGDOLLCUP/Info.plist";
+				INFOPLIST_FILE = "RagdollClash/Info.plist";
 				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -243,7 +243,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		63F9FAB126D00126FFEA2B22 /* Build configuration list for PBXProject "RAGDOLLCUP" */ = {
+		63F9FAB126D00126FFEA2B22 /* Build configuration list for PBXProject "RagdollClash" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				CC75DB1B36643E45ACB6239B /* Debug */,
@@ -252,7 +252,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		487F726AFBD33DC4F5F74A84 /* Build configuration list for PBXNativeTarget "RAGDOLLCUP" */ = {
+		487F726AFBD33DC4F5F74A84 /* Build configuration list for PBXNativeTarget "RagdollClash" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				0CE1AAD7150B2977DCFD64A3 /* Debug */,
